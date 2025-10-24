@@ -1,0 +1,92 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/vite.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>用户管理微应用</title>
+    <!-- 添加 Qiankun 生命周期 -->
+    <!-- <script>
+      // 简化的生命周期函数
+      window["user-management"] = {
+        async bootstrap() {
+          console.log("[user-management] bootstrap");
+          return Promise.resolve();
+        },
+
+        async mount(props) {
+          console.log("[user-management] mount", props);
+
+          // 设置 webpack public path（如果使用 webpack）
+          if (window.__POWERED_BY_QIANKUN__) {
+            // 对于 Vite，主要设置 base
+            const publicPath = props.routerBase || "/user-management/";
+
+            // 动态设置 base
+            const base = document.createElement("base");
+            base.href = publicPath;
+            document.head.prepend(base);
+          }
+
+          return Promise.resolve();
+        },
+
+        async unmount(props) {
+          console.log("[user-management] unmount", props);
+          // 清理工作
+          const container = props.container;
+          if (container) {
+            container.innerHTML = "";
+          }
+          return Promise.resolve();
+        },
+      };
+
+      // 非 Qiankun 环境直接执行
+      if (!window.__POWERED_BY_QIANKUN__) {
+        console.log("Standalone mode");
+      }
+    </script> -->
+    <script crossorigin="">import('/user-management/assets/index-3b2f442c.js').finally(() => {
+            
+    const qiankunLifeCycle = window.moudleQiankunAppLifeCycles && window.moudleQiankunAppLifeCycles['user-management'];
+    if (qiankunLifeCycle) {
+      window.proxy.vitemount((props) => qiankunLifeCycle.mount(props));
+      window.proxy.viteunmount((props) => qiankunLifeCycle.unmount(props));
+      window.proxy.vitebootstrap(() => qiankunLifeCycle.bootstrap());
+      window.proxy.viteupdate((props) => qiankunLifeCycle.update(props));
+    }
+  
+          })</script>
+    <link rel="stylesheet" href="/user-management/assets/index-60e3d3a2.css">
+  </head>
+  <body>
+    <div id="user-management-root">
+      <!-- 加载中的提示 -->
+      <div style="text-align: center; padding: 50px">
+        <h3>用户管理微应用加载中...</h3>
+      </div>
+    </div>
+    
+  
+
+<script>
+  const createDeffer = (hookName) => {
+    const d = new Promise((resolve, reject) => {
+      window.proxy && (window.proxy[`vite${hookName}`] = resolve)
+    })
+    return props => d.then(fn => fn(props));
+  }
+  const bootstrap = createDeffer('bootstrap');
+  const mount = createDeffer('mount');
+  const unmount = createDeffer('unmount');
+  const update = createDeffer('update');
+
+  ;(global => {
+    global.qiankunName = 'user-management';
+    global['user-management'] = {
+      bootstrap,
+      mount,
+      unmount,
+      update
+    };
+  })(window);
+</script></body></html>

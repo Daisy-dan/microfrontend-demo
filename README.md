@@ -1,1 +1,19 @@
 # microfrontend-demo
+
+This is a demo project for micro frontend architecture.
+
+## node v22
+
+## user-management main-app
+
+## user-management
+
+### pnpm run dev
+
+### pnpm run build
+
+### serve dist -p 7101
+
+## main-app
+
+### pnpm run dev

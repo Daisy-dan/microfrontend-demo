@@ -1,0 +1,52 @@
+.logo {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 8px;
+}
+
+.logo h2 {
+  color: white;
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.user-info {
+  color: #1890ff;
+  font-weight: 500;
+}
+
+.main-content {
+  padding: 20px;
+}
+
+.main-content h1 {
+  color: #1890ff;
+  margin-bottom: 8px;
+}
+
+.main-content p {
+  color: #666;
+  margin-bottom: 16px;
+}
+
+/* 微应用容器样式 */
+#subapp-container {
+  width: 100%;
+}
+
+/* 确保微应用内容正确显示 */
+#subapp-container > div {
+  height: 100%;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .main-content {
+    padding: 10px;
+  }
+}

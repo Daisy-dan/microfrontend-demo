@@ -1,0 +1,78 @@
+.user-management-app {
+  padding: 20px;
+  background: #f5f5f5;
+  min-height: 100%;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #e8e8e8;
+}
+
+.app-header h1 {
+  color: #1890ff;
+  margin: 0;
+  font-size: 24px;
+}
+
+.app-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.env-badge {
+  background: #52c41a;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.app-content {
+  display: flex;
+  gap: 30px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.form-section {
+  flex: 0 0 400px;
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.list-section {
+  flex: 1;
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.user-form {
+  max-width: 100%;
+}
+
+.user-table {
+  margin-top: 20px;
+}
+
+/* 响应式设计 */
+@media (max-width: 1200px) {
+  .app-content {
+    flex-direction: column;
+  }
+
+  .form-section {
+    flex: none;
+    width: 100%;
+  }
+}
