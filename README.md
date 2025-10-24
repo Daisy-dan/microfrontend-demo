@@ -7,7 +7,7 @@ This is a demo project for micro frontend architecture.
 ## user-management main-app
 
 ## user-management
-https://github.com/Daisy-dan/microfrontend-demo/blob/main/w1.png?raw=true
+- ![image](https://github.com/Daisy-dan/microfrontend-demo/blob/main/w1.png?raw=true)
 
 ### pnpm run dev
 
